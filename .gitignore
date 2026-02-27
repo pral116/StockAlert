@@ -1,0 +1,17 @@
+# Standard .NET gitignore
+[Bb]in/
+[Oo]bj/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Secrets and Config
+appsettings.Development.json
+*.env
+
+# Docker
+.dockerignore
